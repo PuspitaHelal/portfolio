@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Puspita Helal | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:cyan;
+    border-radius:20px;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.3);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+    color:cyan;
+}
+
+nav ul{
+    display:flex;
+    gap:35px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+    font-size:15px;
+}
+
+nav ul li a:hover{
+    color:cyan;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    padding:130px 8%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    position:relative;
+}
+
+.hero::before{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:cyan;
+    filter:blur(180px);
+    opacity:0.12;
+    top:-150px;
+    left:-100px;
+}
+
+.hero-text{
+    max-width:700px;
+    z-index:1;
+}
+
+.hero-text h3{
+    color:cyan;
+    font-size:25px;
+    margin-bottom:15px;
+}
+
+.hero-text h1{
+    font-size:75px;
+    line-height:90px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    color:#d0d0d0;
+    line-height:32px;
+    margin-bottom:35px;
+    font-size:17px;
+}
+
+.typing{
+    color:cyan;
+}
+
+.hero-btns{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:16px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    transition:0.4s;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:cyan;
+    color:black;
+}
+
+.btn-primary:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px cyan;
+}
+
+.btn-outline{
+    border:2px solid cyan;
+    color:cyan;
+}
+
+.btn-outline:hover{
+    background:cyan;
+    color:black;
+}
+
+.socials{
+    margin-top:35px;
+    display:flex;
+    gap:20px;
+}
+
+.socials a{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.05);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    transition:0.4s;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.socials a:hover{
+    background:cyan;
+    color:black;
+    transform:translateY(-5px);
+}
+
+.hero-image{
+    position:relative;
+    z-index:1;
+}
+
+.hero-image img{
+    width:380px;
+    border-radius:30px;
+    border:4px solid cyan;
+    box-shadow:0 0 40px rgba(0,255,255,0.4);
+}
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    color: #e9ecf1;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #0d61c7;
+    transform: scale(1.2);
+}
+/* SECTION */
+
+section{
+    padding:120px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.section-title span{
+    color:cyan;
+}
+
+.section-sub{
+    text-align:center;
+    color:#bfbfbf;
+    max-width:750px;
+    margin:auto;
+    margin-bottom:60px;
+    line-height:30px;
+}
+
+/* ABOUT */
+
+.about-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.about-card{
+    background:rgba(255,255,255,0.04);
+    padding:35px;
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.4s;
+}
+
+.about-card:hover{
+    transform:translateY(-10px);
+    border-color:cyan;
+}
+
+.about-card h3{
+    color:cyan;
+    margin-bottom:20px;
+    font-size:26px;
+}
+
+.about-card p{
+    color:#d0d0d0;
+    line-height:30px;
+}
+
+/* SKILLS */
+
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.skill{
+    padding:15px 28px;
+    background:rgba(255,255,255,0.05);
+    border-radius:50px;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.4s;
+}
+
+.skill:hover{
+    background:cyan;
+    color:black;
+    transform:scale(1.08);
+}
+.oj-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.oj-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+}
+
+.oj-card:hover{
+    transform:translateY(-8px);
+    border-color:cyan;
+}
+
+.oj-card h3{
+    color:cyan;
+    margin-bottom:15px;
+}
+
+/* achievements items */
+.oj-item{
+    background:rgba(0,0,0,0.3);
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:10px;
+    color:#ddd;
+}
+
+/* links */
+.oj-links{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.oj-links a{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px;
+    border-radius:10px;
+    background:rgba(0,0,0,0.3);
+    border:1px solid rgba(255,255,255,0.1);
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.oj-links a:hover{
+    background:rgba(0,255,255,0.1);
+    border-color:cyan;
+    color:cyan;
+}
+
+/* PROJECTS */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+    gap:35px;
+}
+
+.project-card{
+    background:#111827;
+    border-radius:25px;
+    overflow:hidden;
+    transition:0.4s;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.project-card:hover{
+    transform:translateY(-12px);
+    border-color:cyan;
+    box-shadow:0 15px 35px rgba(0,255,255,0.2);
+}
+
+.project-card a{
+    text-decoration:none;
+    color:white;
+}
+
+.project-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.project-card:hover img{
+    transform:scale(1.06);
+}
+
+.project-content{
+    padding:28px;
+}
+
+.project-content h3{
+    color:cyan;
+    margin-bottom:15px;
+    font-size:25px;
+}
+
+.project-content p{
+    color:#d0d0d0;
+    line-height:28px;
+    margin-bottom:18px;
+}
+
+.project-tech{
+    color:cyan;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* TIMELINE */
+
+.timeline{
+    position:relative;
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:'';
+    position:absolute;
+    width:3px;
+    height:100%;
+    background:cyan;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.timeline-item{
+    width:50%;
+    padding:20px 40px;
+    position:relative;
+}
+
+.timeline-item:nth-child(odd){
+    left:0;
+    text-align:right;
+}
+
+.timeline-item:nth-child(even){
+    left:50%;
+}
+
+.timeline-box{
+    background:rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.timeline-box h3{
+    color:cyan;
+    margin-bottom:12px;
+}
+
+.timeline-box p{
+    color:#d0d0d0;
+    line-height:28px;
+}
+
+/* CONTACT */
+
+.contact-container{
+    max-width:800px;
+    margin:auto;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+input, textarea{
+    background:rgba(255,255,255,0.05);
+    border:none;
+    outline:none;
+    padding:18px;
+    border-radius:15px;
+    color:white;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+textarea{
+    height:180px;
+    resize:none;
+}
+
+button{
+    padding:16px;
+    background:cyan;
+    border:none;
+    border-radius:50px;
+    font-size:17px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px cyan;
+}
+
+/* FOOTER */
+
+footer{
+    padding:30px;
+    text-align:center;
+    color:#a8a8a8;
+    border-top:1px solid rgba(255,255,255,0.08);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+    nav ul{
+        display:none;
+    }
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding-top:150px;
+    }
+
+    .hero-btns{
+        justify-content:center;
+    }
+
+    .socials{
+        justify-content:center;
+    }
+
+    .hero-text h1{
+        font-size:52px;
+        line-height:65px;
+    }
+
+    .hero-image img{
+        width:300px;
+    }
+
+    .timeline::before{
+        left:0;
+    }
+
+    .timeline-item{
+        width:100%;
+        left:0 !important;
+        text-align:left !important;
+        padding-left:40px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">Puspita.</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+         <li><a href="#oj">OJ</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+
+        <h3>Hello, I'm</h3>
+
+        <h1>Puspita Helal</h1>
+
+        <h2 class="typing" id="typing"></h2>
+
+        <p>
+            Computer Science and Engineering student passionate about Software Engineering, Artificial Intelligence, Competitive Programming, and Modern Web Development. I build high-performance applications with beautiful user experiences.
+        </p>
+
+        <div class="hero-btns">
+
+            <a href="cv.pdf" download class="btn btn-primary">
+                Download CV
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+                Hire Me
+            </a>
+
+        </div>
+
+        <div class="socials">
+
+            <a href="https://github.com/PuspitaHelal" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/puspita-helal-a850a3353/" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="https://www.facebook.com/puspita.helal.127" target="_blank">
+                <i class="fab fa-facebook"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="p.png" alt="Puspita">
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="section-title">
+        About <span>Me</span>
+    </h2>
+
+    <p class="section-sub">
+        Passionate developer and researcher with strong interest in AI, software engineering, scalable systems, and modern web technologies.
+    </p>
+
+    <div class="about-container">
+
+        <div class="about-card">
+            <h3>Who I Am</h3>
+
+            <p>
+                I am a CSE student focused on building impactful software systems and solving real-world problems through technology and innovation.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>Research Interests</h3>
+
+            <p>
+                Artificial Intelligence, Machine Learning, Explainable AI, Software Engineering, Competitive Programming, and Scalable Web Applications.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2 class="section-title">
+        Technical <span>Skills</span>
+    </h2>
+
+    <p class="section-sub">
+        Technologies and tools I use to build scalable and efficient applications.
+    </p>
+
+    <div class="skills-container">
+
+        <div class="skill">C++</div>
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">Laravel</div>
+        <div class="skill">PHP</div>
+        <div class="skill">React</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Tailwind CSS</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">Machine Learning</div>
+        <div class="skill">Data Structures</div>
+        <div class="skill">Algorithms</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">OpenGL</div>
+        <div class="skill">Arduino</div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2 class="section-title">
+        Featured <span>Projects</span>
+    </h2>
+
+    <p class="section-sub">
+        Selected projects showcasing full-stack development and AI expertise.
+    </p>
+
+    <div class="projects">
+
+        <div class="project-card">
+
+            <a href="https://github.com/PuspitaHelal/Food_Zone" target="_blank">
+
+                <img src="foodzone.jpeg" alt="Food Zone">
+
+                <div class="project-content">
+
+                    <h3>Food Zone</h3>
+
+                    <p>
+                        Full-stack food delivery platform with modern responsive design and backend integration.
+                    </p>
+
+                    <div class="project-tech">
+                        Django • Python • MySQL
+                    </div>
+
+                </div>
+
+            </a>
+
+        </div>
+
+        <div class="project-card">
+
+            <a href="https://github.com/PuspitaHelal/Python_Game" target="_blank">
+
+                <img src="game.jpg" alt="Python Game">
+
+                <div class="project-content">
+
+                    <h3>Python Game</h3>
+
+                    <p>
+                        Interactive game application developed using Python with gameplay mechanics and animations.
+                    </p>
+
+                    <div class="project-tech">
+                        Python • Game Development
+                    </div>
+
+                </div>
+
+            </a>
+
+        </div>
+
+        <div class="project-card">
+
+            <a href="https://github.com/PuspitaHelal/Simple_Blog_Website" target="_blank">
+
+                <img src="blog.jpeg" alt="Blog Website">
+
+                <div class="project-content">
+
+                    <h3>Blog Website</h3>
+
+                    <p>
+                        Modern responsive blog platform with beautiful UI design and dynamic content structure.
+                    </p>
+
+                    <div class="project-tech">
+                        HTML • CSS • JavaScript
+                    </div>
+
+                </div>
+
+            </a>
+
+        </div>
+
+        <div class="project-card">
+
+            <a href="https://github.com/PuspitaHelal/Food_ordering_system" target="_blank">
+
+                <img src="ordering.png" alt="Food Ordering">
+
+                <div class="project-content">
+
+                    <h3>Food Ordering System</h3>
+
+                    <p>
+                        Complete ordering management system with authentication and customer interaction features.
+                    </p>
+
+                    <div class="project-tech">
+                        Laravel • PHP • MySQL
+                    </div>
+
+                </div>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <h2 class="section-title">
+        Education & <span>Journey</span>
+    </h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <div class="timeline-box">
+
+                <h3>B.Sc in Computer Science & Engineering</h3>
+
+                <p>
+                    Eastern University, Dhaka <br>
+                    2022 - 2026 <br>
+                    CGPA: 3.91/4.00
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="timeline-box">
+
+                <h3>Competitive Programming</h3>
+
+               <div class="oj-card">
+<h3>Contest Achievements</h3>
+<p>ICPC Asia Dhaka Regional - Rank 96</p>
+<p>BUET IUPC - Rank 85</p>
+</div>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="timeline-box">
+
+                <h3>Research Work</h3>
+
+                <p>
+                    Research on Explainable AI and Mental Health Prediction Systems accepted for oral presentation.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="oj">
+
+    <h2 class="section-title">
+        Competitive <span>Programming</span>
+    </h2>
+
+    <p class="section-sub">
+        My competitive programming journey and online judge profiles.
+    </p>
+
+    <div class="oj-grid">
+
+        <!-- ACHIEVEMENTS CARD -->
+        <div class="oj-card">
+
+            <h3>🏆 Contest Achievements</h3>
+
+            <div class="oj-list">
+
+                <div class="oj-item">
+                    ICPC Asia Dhaka Regional — Rank 96
+                </div>
+
+                <div class="oj-item">
+                    BUET IUPC — Rank 85
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ONLINE JUDGES CARD -->
+        <div class="oj-card">
+
+            <h3>💻 Online Judges</h3>
+
+            <div class="oj-links">
+
+                <a href="https://codeforces.com/profile/sparkle_01" target="_blank">
+                    Codeforces <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="https://www.codechef.com/users/puspo_001" target="_blank">
+                    CodeChef <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="https://leetcode.com/u/puspoo/" target="_blank">
+                    LeetCode <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="https://atcoder.jp/users/unknown_001" target="_blank">
+                    AtCoder <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="https://www.spoj.com/users/newbie_001" target="_blank">
+                    SPOJ <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RESEARCH -->
+
+<section id="research">
+
+    <h2 class="section-title">
+        Research & <span>Publication</span>
+    </h2>
+
+    <p class="section-sub">
+        Research contributions in AI and Machine Learning.
+    </p>
+
+    <div class="about-container">
+
+        <div class="about-card">
+
+            <h3>ICAIMLBDS-26</h3>
+
+            <p>
+                “An Ensemble-Driven and Explainable Framework for Psychological Risk Prediction in University Students”
+            </p>
+
+        </div>
+
+        <div class="about-card">
+
+            <h3>Research Areas</h3>
+
+            <p>
+                Artificial Intelligence, Machine Learning, Explainable AI, Software Engineering, Web Technologies.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2 class="section-title">
+        Contact <span>Me</span>
+    </h2>
+
+    <p class="section-sub">
+        Let’s build something amazing together.
+    </p>
+
+    <div class="contact-container">
+
+        <form>
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <textarea placeholder="Your Message"></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+           <!-- Social Media Links -->
+        <div class="social-links" style="margin-top: 20px; text-align: center;">
+            <a href="https://github.com/PuspitaHelal" target="_blank"><i class="fab fa-github fa-2x"></i></a>
+            <a href="https://www.linkedin.com/in/puspita-helal-a850a3353/" target="_blank"><i class="fab fa-linkedin fa-2x"></i></a>
+            <a href="https://www.facebook.com/puspita.helal.127#" target="_blank"><i class="fab fa-facebook fa-2x"></i></a>
+        </div>
+    </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    © 2026 Puspita Helal | Software Engineer & AI Researcher
+</footer>
+
+<!-- TYPING SCRIPT -->
+
+<script>
+
+const text = [
+    "Software Engineer",
+    "AI Researcher",
+    "Competitive Programmer",
+    "Full Stack Developer"
+];
+
+let speed = 100;
+let textIndex = 0;
+let charIndex = 0;
+
+const typing = document.getElementById("typing");
+
+function type(){
+
+    if(charIndex < text[textIndex].length){
+
+        typing.innerHTML += text[textIndex].charAt(charIndex);
+        charIndex++;
+
+        setTimeout(type,speed);
+
+    }
+    else{
+
+        setTimeout(erase,1500);
+
+    }
+
+}
+
+function erase(){
+
+    if(charIndex > 0){
+
+        typing.innerHTML = text[textIndex].substring(0,charIndex-1);
+
+        charIndex--;
+
+        setTimeout(erase,50);
+
+    }
+    else{
+
+        textIndex++;
+
+        if(textIndex >= text.length){
+            textIndex = 0;
+        }
+
+        setTimeout(type,500);
+
+    }
+
+}
+
+window.onload = type;
+
+</script>
+
+</body>
+</html>
